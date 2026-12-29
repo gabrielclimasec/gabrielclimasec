@@ -1,16 +1,16 @@
-## Hi there 👋
+# Gabriel Cavalcante Lima
 
-<!--
-**gabrielclimasec/gabrielclimasec** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I have a technical degree in Computer Networks and I am building my career in IT.
 
-Here are some ideas to get you started:
+## Currently learning
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Python: Cisco Networking Academy, Python Essentials 1
+- Git and GitHub
+
+## Areas of interest
+
+Networking, Linux, cybersecurity and cloud.
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/gabriel-cavalcante-lima-ti)
